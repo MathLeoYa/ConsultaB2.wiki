@@ -1,0 +1,1 @@
+# [Manifiesto reactivo](https://github.com/MathLeoYa/ConsultaB2/wiki/Patr%C3%B3n-Observer)
