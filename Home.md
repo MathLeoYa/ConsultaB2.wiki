@@ -5,5 +5,6 @@
 ## [2) Patrón Observer](https://github.com/MathLeoYa/ConsultaB2/wiki/Patrón-Observer)
 ## [3) Ventajas y Desventajas de la Programación Reactiva](https://github.com/MathLeoYa/ConsultaB2/wiki/Ventajas-y-Desventajas-de-la-Programación-Reactiva)
 ## [4) Frameworks Reactivos](https://github.com/MathLeoYa/ConsultaB2/wiki/Frameworks-Reactivos)
+## [5) Operadores de la Programación Reactiva](https://github.com/MathLeoYa/ConsultaB2/wiki/Operadores-de-la-Programación-Reactiva)
 
 
